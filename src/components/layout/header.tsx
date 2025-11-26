@@ -39,16 +39,23 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 items-center">
-        <Link href="/" className="mr-6 flex items-center gap-2">
+        <Link href="/" className="mr-auto flex items-center gap-2">
           <Sparkles className="h-6 w-6 text-primary" />
           <span className="font-headline text-lg font-bold">AlphaTec</span>
         </Link>
-        <nav className="hidden items-center gap-6 text-sm font-medium md:flex">
-          {navLinks.map((link) => (
-            <NavLink key={link.href} {...link} />
-          ))}
-        </nav>
-        <div className="flex flex-1 items-center justify-end md:hidden">
+        
+        <div className="hidden md:flex items-center gap-6">
+          <nav className="items-center gap-6 text-sm font-medium flex">
+            {navLinks.map((link) => (
+              <NavLink key={link.href} {...link} />
+            ))}
+          </nav>
+            <Button asChild>
+                <Link href="/contact">Get in Touch</Link>
+            </Button>
+        </div>
+
+        <div className="flex items-center justify-end md:hidden">
           <Sheet open={isSheetOpen} onOpenChange={setSheetOpen}>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
@@ -67,15 +74,14 @@ export function Header() {
                     <NavLink key={link.href} {...link} className="text-lg" />
                   ))}
                 </nav>
+                <Button asChild className="mt-4">
+                    <Link href="/contact">Get in Touch</Link>
+                </Button>
               </div>
             </SheetContent>
           </Sheet>
         </div>
-        <div className="ml-auto hidden md:block">
-            <Button asChild>
-                <Link href="/contact">Get in Touch</Link>
-            </Button>
-        </div>
+
       </div>
     </header>
   );
