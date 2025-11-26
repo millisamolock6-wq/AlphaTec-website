@@ -17,7 +17,7 @@ export function Footer() {
           <div className="md:col-span-1">
             <Link href="/" className="flex items-center gap-2">
               <Sparkles className="h-8 w-8 text-primary" />
-              <span className="font-headline text-2xl font-bold">Alpha Spark</span>
+              <span className="font-headline text-2xl font-bold">AlphaTec</span>
             </Link>
             <p className="mt-4 text-sm text-muted-foreground">Igniting Your Digital Presence.</p>
           </div>
@@ -59,7 +59,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-5 w-5 flex-shrink-0 text-muted-foreground" />
-                <a href="mailto:contact@alphaspark.dev" className="text-sm text-muted-foreground hover:text-primary">contact@alphaspark.dev</a>
+                <a href="mailto:contact@alphatec.dev" className="text-sm text-muted-foreground hover:text-primary">contact@alphatec.dev</a>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="h-5 w-5 flex-shrink-0 text-muted-foreground" />
@@ -69,7 +69,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Alpha Spark. All Rights Reserved.</p>
+          <p>&copy; {new Date().getFullYear()} AlphaTec. All Rights Reserved.</p>
         </div>
       </div>
     </footer>

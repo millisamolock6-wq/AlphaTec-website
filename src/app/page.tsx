@@ -54,7 +54,7 @@ export default function Home() {
             Igniting Your Digital Presence
           </h1>
           <p className="mt-4 max-w-2xl text-lg md:text-xl text-primary-foreground/80">
-            Alpha Spark is a full-service digital marketing agency dedicated to helping your business grow and thrive in the online world.
+            AlphaTec is a full-service digital marketing agency dedicated to helping your business grow and thrive in the online world.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4">
             <Button size="lg" asChild>

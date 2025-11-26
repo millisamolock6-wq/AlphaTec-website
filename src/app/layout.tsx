@@ -5,7 +5,7 @@ import { Footer } from '@/components/layout/footer';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Alpha Spark - Digital Marketing Agency',
+  title: 'AlphaTec - Digital Marketing Agency',
   description: 'Igniting Your Digital Presence.',
 };
 

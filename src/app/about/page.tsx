@@ -47,7 +47,7 @@ export default function AboutPage() {
         )}
         <div className="absolute inset-0 bg-primary/70" />
         <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-white px-4">
-          <h1 className="font-headline text-4xl font-bold md:text-6xl">About Alpha Spark</h1>
+          <h1 className="font-headline text-4xl font-bold md:text-6xl">About AlphaTec</h1>
           <p className="mt-4 max-w-2xl text-lg">The minds behind the magic, dedicated to your success.</p>
         </div>
       </section>

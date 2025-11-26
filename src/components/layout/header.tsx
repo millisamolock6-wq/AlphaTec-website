@@ -41,7 +41,7 @@ export function Header() {
       <div className="container flex h-16 items-center">
         <Link href="/" className="mr-6 flex items-center gap-2">
           <Sparkles className="h-6 w-6 text-primary" />
-          <span className="font-headline text-lg font-bold">Alpha Spark</span>
+          <span className="font-headline text-lg font-bold">AlphaTec</span>
         </Link>
         <nav className="hidden items-center gap-6 text-sm font-medium md:flex">
           {navLinks.map((link) => (
@@ -60,7 +60,7 @@ export function Header() {
               <div className="flex flex-col gap-6 p-6">
                 <Link href="/" className="mb-4 flex items-center gap-2" onClick={() => setSheetOpen(false)}>
                   <Sparkles className="h-6 w-6 text-primary" />
-                  <span className="font-headline text-lg font-bold">Alpha Spark</span>
+                  <span className="font-headline text-lg font-bold">AlphaTec</span>
                 </Link>
                 <nav className="grid gap-4">
                   {navLinks.map((link) => (
