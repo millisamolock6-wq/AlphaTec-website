@@ -54,7 +54,7 @@ export default function AboutPage() {
 
       {/* Mission and Vision */}
       <section className="py-16 md:py-24">
-        <div className="container">
+        <div className="container px-4 md:px-6">
           <div className="grid grid-cols-1 gap-12 md:grid-cols-3">
             {values.map(value => (
               <div key={value.title} className="text-center">
@@ -71,7 +71,7 @@ export default function AboutPage() {
 
       {/* Team Section */}
       <section className="py-16 md:py-24 bg-secondary">
-        <div className="container">
+        <div className="container px-4 md:px-6">
           <div className="text-center">
             <h2 className="font-headline text-3xl font-bold md:text-4xl">Meet Our Experts</h2>
             <p className="mt-4 max-w-2xl mx-auto text-muted-foreground">

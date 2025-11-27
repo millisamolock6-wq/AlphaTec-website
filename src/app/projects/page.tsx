@@ -51,7 +51,7 @@ const projectPortfolio = [
 export default function ProjectsPage() {
   return (
     <div className="bg-background">
-      <div className="container py-16 md:py-24">
+      <div className="container py-16 md:py-24 px-4 md:px-6">
         <div className="text-center max-w-3xl mx-auto">
           <h1 className="font-headline text-4xl font-bold tracking-tight md:text-5xl">Our Work</h1>
           <p className="mt-4 text-lg text-muted-foreground">
