@@ -68,7 +68,7 @@ export default function Home() {
       </section>
       
       {/* Services Preview */}
-      <section id="services" className="py-16 md:py-24 bg-background">
+      <section id="services" className="w-full py-16 md:py-24 bg-background">
         <div className="container">
           <div className="text-center">
             <h2 className="font-headline text-3xl font-bold md:text-4xl">Our Core Services</h2>
@@ -98,7 +98,7 @@ export default function Home() {
       </section>
 
       {/* Projects Preview */}
-      <section id="projects" className="py-16 md:py-24 bg-secondary">
+      <section id="projects" className="w-full py-16 md:py-24 bg-secondary">
         <div className="container">
           <div className="text-center">
             <h2 className="font-headline text-3xl font-bold md:text-4xl">Our Success Stories</h2>
@@ -137,7 +137,7 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-primary text-primary-foreground">
+      <section className="w-full py-20 bg-primary text-primary-foreground">
         <div className="container text-center">
           <h2 className="font-headline text-3xl font-bold">Ready to Grow Your Business?</h2>
           <p className="mt-4 max-w-xl mx-auto">Let's build something great together. Get in touch with us to start your project.</p>
