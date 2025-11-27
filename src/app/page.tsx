@@ -49,9 +49,9 @@ export default function Home() {
           />
         )}
         <div className="absolute inset-0 bg-primary/70" />
-        <div className="relative z-10 flex h-full flex-col items-center justify-center text-center px-4">
+        <div className="container relative z-10 flex h-full flex-col items-center justify-center text-center px-4">
           <h1 className="font-headline text-4xl font-bold md:text-6xl lg:text-7xl leading-tight">
-            Igniting Your Digital Presence
+            Ignite Your Digital Presence
           </h1>
           <p className="mt-4 max-w-2xl text-lg md:text-xl text-primary-foreground/80">
             AlphaTec is a full-service digital marketing agency dedicated to helping your business grow and thrive in the online world.

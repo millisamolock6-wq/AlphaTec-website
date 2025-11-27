@@ -6,7 +6,7 @@ import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
   title: 'AlphaTec - Digital Marketing Agency',
-  description: 'Igniting Your Digital Presence.',
+  description: 'Ignite Your Digital Presence.',
 };
 
 export default function RootLayout({
