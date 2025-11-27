@@ -69,7 +69,7 @@ export default function Home() {
       
       {/* Services Preview */}
       <section id="services" className="w-full py-16 md:py-24 bg-background">
-        <div className="container">
+        <div className="container px-4 md:px-6">
           <div className="text-center">
             <h2 className="font-headline text-3xl font-bold md:text-4xl">Our Core Services</h2>
             <p className="mt-4 max-w-2xl mx-auto text-muted-foreground">We offer a range of services to elevate your business.</p>
@@ -99,7 +99,7 @@ export default function Home() {
 
       {/* Projects Preview */}
       <section id="projects" className="w-full py-16 md:py-24 bg-secondary">
-        <div className="container">
+        <div className="container px-4 md:px-6">
           <div className="text-center">
             <h2 className="font-headline text-3xl font-bold md:text-4xl">Our Success Stories</h2>
             <p className="mt-4 max-w-2xl mx-auto text-muted-foreground">See how we've helped businesses like yours succeed.</p>
@@ -138,7 +138,7 @@ export default function Home() {
 
       {/* CTA Section */}
       <section className="w-full py-20 bg-primary text-primary-foreground">
-        <div className="container text-center">
+        <div className="container text-center px-4 md:px-6">
           <h2 className="font-headline text-3xl font-bold">Ready to Grow Your Business?</h2>
           <p className="mt-4 max-w-xl mx-auto">Let's build something great together. Get in touch with us to start your project.</p>
           <Button asChild size="lg" variant="secondary" className="mt-8">
